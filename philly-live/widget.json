@@ -1,1 +1,29 @@
-{"skill": "0c962cd2.3d3415b7", "harness": "1.1", "name": "Philly Live", "prompt": "Make an iOS widget for live Philly sports only that tracks all Philly sports live", "look": {"level": 3, "style": "Stadium scoreboard", "idea": "Which Philly game is on and the score", "hero": "score of the live or next game", "archetype": "board", "palette": "navy board, team color accents", "type": "default, scores bold"}, "hosts": ["site.api.espn.com"], "location": false, "settings": [], "connector": null, "updates": [{"kind": "poll", "origin": "inferred", "minutes": 5}]}
+{
+ "skill": "0c962cd2.a138e249",
+ "harness": "1.1",
+ "name": "Philly Live",
+ "prompt": "Make an iOS widget for live Philly sports only that tracks all Philly sports live. Play by play, with team logos.",
+ "look": {
+  "level": 3,
+  "style": "Stadium scoreboard",
+  "idea": "Which Philly game is on and the score",
+  "hero": "score of the live or next game",
+  "archetype": "board",
+  "palette": "navy board, team color accents",
+  "type": "default, scores bold"
+ },
+ "hosts": [
+  "site.api.espn.com",
+  "a.espncdn.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 5
+  }
+ ]
+}
